@@ -1,0 +1,511 @@
+/*style background color, font size, and font family for whole webpage*/
+:root {
+    --bg-maincolor: #2A2D3A;
+    --bg-maincolor-transparent40: rgb(42, 45, 58,40%);
+    --bg-maincolor-transparent20: rgb(42, 45, 58,20%);
+    --bg-maincolor-transparent10: rgb(42, 45, 58,10%);
+    --color-white: #FFFFFF;
+    --text-maincolor: #2A2D3A;
+    --text-secondcolor: #8A8F9C;
+    --text-highlight-color:#FFB74D;
+    --border-radius:10px;
+    --margin-10:10px;
+    --margin-20:20px;
+    --margin-30:30px;
+}
+
+* {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.6;
+    font-size: 16px;
+    scroll-padding: 100px;
+}
+
+body{
+    width: 100%;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 26px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+/*style navigation bar*/
+nav {
+    background:var(--bg-maincolor);
+    font-family: var(--text-font);
+    font-size: var(--text-size-h3);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    position: sticky;
+    top:0;
+}
+
+
+.nav-left, .nav-right {
+    background-color: var(--bg-maincolor);
+    display: flex;
+    align-items: center;
+}
+
+.nav-item {
+    background-color: var(--bg-maincolor);
+    margin: 0 var(--margin-20);
+    position: relative;
+}
+
+.nav-link {
+    background-color: var(--bg-maincolor);
+    text-decoration: none;
+    color:  #FFFFFF;
+    font-weight: 20px;
+    position: relative;
+    font-weight: bold;
+    overflow: auto;
+}
+
+.nav-link:hover {
+    color: #3498db;
+}
+
+/* style homepage-banner*/
+
+.banner {
+    background-color: transparent;
+    background-image: url("./image/index-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+
+.banner-content{
+    background-color: rgb(255,255,255,0.4);
+    margin-left: 50px;
+    margin-right: auto;
+}
+
+/* style homepage-service section*/
+
+.service{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: stretch;
+    background-color: var(--bg-maincolor-transparent40);
+    flex-wrap: wrap;
+}
+
+.servic-content {
+    flex: 1;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    margin: var(--margin-20);
+    background-color: white;
+    min-height: 300px;
+    border-radius: var(--border-radius);
+    box-shadow: 10px 10px var(--bg-maincolor);
+}
+
+.servic-content p {
+    margin-top: var(--margin-30);
+    margin-bottom: var(--margin-30);
+    padding: 20px;
+    text-align: left;
+}
+
+/* style home-testimonial section */
+
+.testimonial {
+    padding:10px; 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: var(--color-white);
+}
+
+.testimonial blockquote {
+    margin-left:var(--margin-30);
+    margin-right: var(--margin-30);
+
+}
+
+.testimonial blockquote::first-letter{
+    font-weight: bold;
+    font-size: 120%;
+}
+
+.testimonial p {
+    text-align: right;
+    margin-left: var(--margin-30);
+    margin-right: var(--margin-30);   
+}
+
+.testimonial:hover span{
+    color: var(--text-highlight-color);
+    font-size: larger;
+    font-weight: bolder;
+}
+
+/* style top sections (under navbar before main content) of all pages except homepage */
+#abouttop, #solutiontop, #casetop, #contacttop, #privacytop {
+    padding: 20px;
+    background-color: var(--bg-maincolor-transparent20);
+    color:var(--text-maincolor);  
+}
+
+
+
+/* style about page */
+.about {
+    display: flex;
+}
+
+/* about page - mission banner */
+.mission {
+    width: 30%;
+    padding:20px;
+    background: #f8fafc;
+    border-left: 4px solid var(--bg-maincolor);
+    background: linear-gradient(135deg, var(--bg-maincolor) 0%, var(--bg-maincolor-transparent40) 100%);
+    margin-right: 30px;
+    text-align: start;
+}
+
+.mission p{
+    color:var(--text-secondcolor);
+    margin-top: 20px;
+    color: var(--color-white);
+    font-weight: bold;
+}
+
+/* about page - usp */
+.usp {
+    width: 70%;
+    padding: 20px;
+    border: 1px solid var(--bg-maincolor);
+    border-top: 4px solid var(--bg-maincolor);
+}
+
+.usp-content {
+    margin-top: var(--margin-30);
+    padding: 20px;
+    background-color: var(--bg-maincolor-transparent20);
+    border-radius: var(--border-radius);
+}
+
+/* solution page - head subtitle */
+.solutionsubt {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    background-color: var(--bg-maincolor-transparent20);
+}
+
+
+/* solution page - card for 4 service areas */
+.solutions {
+    background-color: var(--bg-maincolor-transparent40);
+    padding:20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+
+.solutions-item {
+    margin: var(--margin-20);
+    padding: 20px;
+    flex:1;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius);
+    border-left: 2px solid var(--bg-maincolor);
+    border-top: 2px solid var(--bg-maincolor);
+}
+
+.solutions-item h4 {
+    text-align: center;
+    height: 100px;
+}
+
+/* pseudo element make first text in each card larger  */
+.solution-text p::first-letter {
+    font-size: 120%;
+    font-weight: bold;
+} 
+
+/* solution page approach section */
+.approach {
+    background-color: var(--bg-maincolor-transparent20);
+}
+
+.approach h3 {
+    padding: 20px;
+}
+
+/* solution page - card for 3 steps in approach section */
+.step {
+    display: flex;
+    flex-wrap: wrap; 
+    padding: 20px;
+    justify-content: space-around;
+}
+
+.step-item {
+    flex:1;
+    background-color: var(--bg-maincolor-transparent40);
+    padding: 20px;
+    text-align: center;
+    margin: 20px;
+    border-radius: var(--border-radius);
+}
+
+.step-no {
+    font-weight: bold;
+    color:var(--color-white);
+    background-color: var(--bg-maincolor);
+    border-radius: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: var(--margin-20);
+}
+
+.solutions-item h4 {
+    margin-bottom: var(--margin-20);
+}
+
+/* case study page - 1st image on left, 2nd image on right */
+
+.case-logistic img {
+    float:left;
+    width:30%;
+    margin-right: var(--margin-20);
+}
+
+.case-manu img {
+    float:right;
+    width:30%;
+    margin-left: var(--margin-20);
+}
+
+/* case study page - case text*/
+.case-content {
+    padding: 20px;
+    margin: var(--margin-20);
+    box-shadow: 0 10px 30px var(--bg-maincolor-transparent20);
+    border-radius: var(--border-radius);
+}
+
+.case-content h4{
+    background-color: var(--bg-maincolor-transparent40);
+    padding: 6px;
+    border-radius: var(--border-radius);
+    margin-bottom: var(--margin-10);
+}
+
+.case-content ul {
+    margin: var(--margin-10);
+    list-style-position: inside;
+    list-style-type: disc;
+}
+
+/* pseudo class - highlight key figures and words when hover over each case study */
+.case-manu:hover span{
+    font-weight: bolder;
+    color:var(--text-highlight-color);
+    background-color: var(--bg-maincolor);
+    padding: 5px;
+    transition: 300ms;
+}
+
+.case-logistic:hover span{
+    font-weight: bolder;
+    color:var(--text-highlight-color);
+    background-color: var(--bg-maincolor);
+    padding: 5px;
+    transition: 300ms;
+}
+
+/* contact page*/
+.contact-page {
+    display: flex;
+    padding-left: 20px;
+    width: 100%;
+    max-width: 1200px;
+    align-items: stretch;
+}
+
+/* contact page - make all items display vertically when screen size is medium or smaller*/
+@media (max-width:768px) {
+    .contact-page {
+        flex-direction: column;
+    }
+
+    .contact-word {
+        border-bottom-left-radius: 0;
+        border-top-right-radius: var(--border-radius);
+    }
+
+    .contact-form {
+        border-left: 2px solid var(--bg-maincolor);
+        border-right: 2px solid var(--bg-maincolor);
+        border-bottom-left-radius: var(--border-radius);
+        border-bottom-right-radius: var(--border-radius);
+    }
+}
+
+/* contact page - heading area */
+.contact-word {
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--bg-maincolor-transparent20);
+    border-top-left-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.contact-word p{
+    background-color: var(--bg-maincolor-transparent20);
+    padding: 50px 20px;
+    font-weight: 600;
+    color: white;
+}
+
+/* contact page - form area */
+.contact-form {
+    flex:1;
+    padding: 50px 40px;
+}
+
+.form-item label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--bg-maincolor);
+    font-weight: 600;
+}
+
+.form-item small {
+    font-size: smaller;
+    color: var(--text-secondcolor);
+}
+
+.form-item input, .form-item textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--bg-maincolor);
+    border-radius: var(--border-radius);
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+
+/* pseudo class - highlight input areas when editing*/
+.contact-form input:focus, .contact-form textarea:focus {
+            outline: none;
+            border-color: #2A2D3A;
+            box-shadow: 0 0 0 3px var(--bg-maincolor-transparent10);
+            background-color: var(--bg-maincolor-transparent10);
+}
+
+.contact-form p{
+    margin-top: var(--margin-20);
+    margin-bottom: var(--margin-20);
+    color: var(--bg-maincolor);
+    font-size: large;
+    font-weight: 600;
+}
+
+/* contact page-form-submit button */
+.submitbutton {
+    background-color: var(--bg-maincolor);
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    text-align: center;
+    text-decoration: none;
+    margin: 10px 2px;
+    cursor: pointer;
+    font-weight: bolder;
+    border-radius: var(--border-radius);
+    width: 100%;
+    transition: 0.5s
+}
+
+/* pseudo class for hover over submit button */
+.submitbutton:hover {
+    background-color: var(--bg-maincolor-transparent20);
+    color:var(--bg-maincolor);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px var(--bg-maincolor);
+}
+
+/* style privacy page */
+.privacy-head p{
+    padding: 0 20px 0 20px;
+    background-color: var(--bg-maincolor-transparent20);
+}
+
+/* privacy page - list and sublist */
+.privacy-list {
+    list-style-position: inside;
+    list-style-type: decimal;
+    line-height: 120%;
+    background-color: var(--bg-maincolor-transparent10);
+    padding: 20px 50px 20px 50px;
+    border-top: 2px solid var(--bg-maincolor-transparent40);
+    border-left: 2px solid var(--bg-maincolor-transparent40);
+}
+
+.privacy-sublist {
+    list-style-position: inside;
+    line-height: 120%;
+    background-color: var(--bg-maincolor-transparent10);
+    padding: 10px 10px 10px 30px;
+    border-radius: var(--border-radius);
+} 
+
+.privacy-sublist ul {
+    list-style-position: inside;
+    list-style-type: disc;
+} 
+
+/* style footer section of all pages*/
+footer{
+    padding: 3px;
+    background-color:var(--bg-maincolor);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footertext {
+    flex:1;
+    text-decoration: none;
+    background-color: var(--bg-maincolor);
+    padding: 10px;
+    color: var(--text-secondcolor);
+    text-align: center;
+}
